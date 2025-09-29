@@ -1,0 +1,7 @@
+Utilizado Wamp 3.3.0.5, PHP 7.4.33 e MySql 8.0.31.
+
+Contém códigos para conexão com banco de dados MySql 8.0.31 
+e PHP 5.6.12. Utiliza PDO para conectar-se ao banco de dados.
+ 
+Códigos para inclusão, consulta, alteração e exclusão de dados.
+ 

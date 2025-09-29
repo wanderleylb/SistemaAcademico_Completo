@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<!--
+Referências:
+- https://www.w3schools.com/
+- https://www.w3c.br/
+O Consórcio World Wide Web (W3C) é um consórcio internacional que define padrões para a web.
+-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Wanderley Lopes Batista">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle Acadêmico</title>
+    <!-- Link para o arquivo CSS externo -->
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho principal -->
+    <h1>PROZ EDUCAÇÃO - TÉCNICO EM DESENVOLVIMENTO DE SISTEMAS</h1>
+
+    <br>
+
+    <!-- Menu principal com submenus -->
+    <ul class="menu">
+        <li class="menu-item">
+            <a href="#">ALUNOS</a>
+            <ul class="submenu">
+                <li><a href="cadastro_aluno.html">Cadastro</a></li>
+                <li><a href="consulta_geral_aluno.php">Consulta Geral</a></li>
+                <li><a href="consulta_letra_aluno.php">Consulta por Letra</a></li>
+                <li><a href="editar_aluno.php">Editar</a></li>
+                <li><a href="excluir_aluno.php">Excluir</a></li>
+            </ul>
+        </li>
+        <li class="menu-item">
+            <a href="#">PROFESSORES</a>
+            <ul class="submenu">
+                <li><a href="cadastro_professor.html">Cadastro</a></li>
+                <li><a href="consulta_geral_professor.php">Consulta Geral</a></li>
+                <li><a href="consulta_letra_professor.php">Consulta por Letra</a></li>
+                <li><a href="editar_professor.php">Editar</a></li>
+                <li><a href="excluir_professor.php">Excluir</a></li>
+            </ul>
+        </li>
+        <li class="menu-item">
+            <a href="#">CURSOS</a>
+            <ul class="submenu">
+                <li><a href="cadastro_curso.php">Cadastro</a></li>
+                <li><a href="consulta_geral_curso.php">Consulta Geral</a></li>
+                <li><a href="consulta_letra_curso.php">Consulta por Letra</a></li>
+            </ul>
+        </li>
+        <li class="menu-item">
+            <a href="#">MATRÍCULA CURSO</a>
+            <ul class="submenu">
+                <li><a href="cadastro_matricula.php">Cadastro</a></li>
+                <li><a href="consulta_geral_matricula.php">Consulta Geral</a></li>
+                <li><a href="consulta_numero_matricula.php">Consulta por Código</a></li>
+            </ul>
+        </li>
+    </ul>
+
+    <br>
+
+    <!-- Banner da instituição -->
+    <img id="banner" src="imagem/logotipo.jpg" alt="Logotipo">
+
+    <!-- Conteúdo principal dentro do fieldset -->
+    <fieldset>
+        <legend>PÁGINA INICIAL</legend>
+
+        <!-- Mensagem de boas-vindas -->
+        <p id="bem_vindo">
+            Bem vindo ao <em>Controle Acadêmico</em><br><br>
+            Você poderá consultar suas
+            <a href="#nota">notas,</a> e também suas
+            <a href="#frequencia">frequências.</a>
+        </p>
+
+        <hr>
+
+        <!-- Seção de notas -->
+        <p id="nota">
+            * Nota média para aprovação: 7,0. Essa média é alcançada através da média aritmética das 4 notas bimestrais.
+        </p>
+        <br>
+		<br>
+        <!-- Seção de frequência com estilo aplicado corretamente -->
+        <p id="frequencia">
+            * Frequência para aprovação: 75%. Faltas justificadas através de requisição apresentada pelo aluno serão abonadas.
+        </p>
+        <br>
+		<br>
+        <!-- Seção de conselho escolar -->
+        <p id="conselho">
+            O conselho escolar é soberano para definir a aprovação mesmo que os resultados não tenham sido alcançados.
+        </p>
+        <br>
+        <br>		
+    </fieldset>
+
+    <!-- Rodapé -->
+    <footer>
+        <br>
+        <center>
+            <p>
+                <a href="mailto:wanderleylb@gmail.com">Author: Wanderley Lopes Batista</a> - WLB Qualidade & Desenvolvimento LTDA - Todos os direitos reservados
+            </p>
+        </center>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+               
+			   <meta charset="UTF-8">
+	           <meta name="author" content="Wanderley Lopes Batista">    
+               <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+			   
+	           <title>Cadastro de Matrícula</title>
+			   
+			   <link rel="stylesheet" type="text/css" href="css/estilo.css" />     
+			       
+	           
+</head>
+
+<body>
+
+<!--Menus e Submenus.  Caso ocorra erro no Google Chrome, limpar cache -->
+
+<br>
+
+<ul class="menu">
+
+    <li class="menu-item">
+        <a href="index.html">PÁGINA INICIAL</a>
+    </li>
+  
+    <li class="menu-item">
+        <a href="cadastro_matricula.php">CADASTRAR MATRÍCULA</a>
+     </li>
+	 
+	 <li class="menu-item">
+        <a href="consulta_geral_matricula.php">CONSULTA GERAL MATRÍCULA</a>
+     </li>
+
+     <li class="menu-item">
+        <a href="consulta_letra_matricula.php">CONSULTA  MATRÍCULA 1ª LETRA</a>
+     </li>
+   </ul>
+ 
+ <br>
+
+<?php
+// Utilizado Conexão com o banco de dados Mysql PHP versão 7.4.33 
+// Conexão mysqli utilizando PHP 5.6.12 deve ser adaptada.
+
+require_once 'conexao.php';
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+	$aluno = $_POST['aluno'];
+    $curso = $_POST['curso'];
+    
+    try {
+        // Preparar a consulta usando instrução preparada
+        $inserir = $conexao->prepare("INSERT INTO matricula (id_aluno, id_cursos) 
+                                 VALUES (:aluno, :curso)");
+
+        // bindValue(). Vincular parâmetros à instrução preparada.
+		//Para realizar a definição do valor de um parâmetro.
+		
+        $inserir->bindValue(':aluno', $aluno);
+		$inserir->bindValue(':curso', $curso);
+       
+
+        // Executar a consulta
+        if ($inserir->execute()) {
+            echo "Dados inseridos no Banco de Dados com sucesso!<br />";
+        } else {
+            echo "Erro ao inserir os dados: " . $inserir->errorInfo()[2];
+        }
+
+        // Fechar a instrução preparada
+        $inserir = null;
+    } catch(PDOException $e) {
+        echo "Erro ao inserir os dados: " . $e->getMessage();
+    }
+}
+
+// Fechar a conexão
+$conexao = null;
+?>
+
+</body>
+
+</html>
